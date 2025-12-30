@@ -50,7 +50,7 @@ const MOCK_BOATS: Boat[] = [
     capacity: 9,
     price: 1800,
     location: 'Centro',
-    imageUrl: 'https://naveguetemporada.com/wp-content/uploads/2024/09/Lancha-Coral-26-Buzios-32.jpg',
+    imageUrl: '/images/coral-26.jpg',
     features: ['Toldo', 'Cooler', 'Som']
   },
   {
@@ -60,7 +60,7 @@ const MOCK_BOATS: Boat[] = [
     capacity: 18,
     price: 12000,
     location: 'Porto Frade',
-    imageUrl: 'https://fradeconcierge.com.br/wp-content/uploads/2023/02/7ec14608-85b7-4881-89fc-67e0fb0a54be.jpg',
+    imageUrl: '/images/intermarine-60.jpg',
     features: ['Luxo Supremo', 'Tripulação Completa', 'Seabob']
   }
 ];
