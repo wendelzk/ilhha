@@ -70,7 +70,7 @@ const Footer: React.FC = () => {
         </div>
 
         <div className="border-t border-slate-800 pt-8 text-center text-xs text-slate-500">
-          <p>&copy; {new Date().getFullYear()} Angra Lanchas. Todos os direitos reservados. Clone conceitual criado com React e Gemini.</p>
+          <p>&copy; {new Date().getFullYear()} Angra Lanchas. Todos os direitos reservados.  Desenvolvido por WendelDEV.</p>
         </div>
       </div>
     </footer>
